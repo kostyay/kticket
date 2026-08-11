@@ -1,0 +1,28 @@
+{
+  "name": "kticket",
+  "version": "0.1.10",
+  "description": "Plan and manage detailed, git-backed work with kt.",
+  "author": {
+    "name": "kostyay",
+    "url": "https://github.com/kostyay"
+  },
+  "homepage": "https://github.com/kostyay/kticket",
+  "repository": "https://github.com/kostyay/kticket",
+  "license": "MIT",
+  "keywords": ["tickets", "planning", "epics", "tasks", "git"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "kticket",
+    "shortDescription": "Plan and manage detailed work with kt.",
+    "longDescription": "Create detailed epics, split work into small actionable tickets, model dependencies, and complete work with the kt git-backed issue tracker.",
+    "developerName": "kostyay",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://github.com/kostyay/kticket",
+    "defaultPrompt": [
+      "Turn this plan into a detailed kt epic and small tasks.",
+      "Refine this kt ticket so an agent can implement it.",
+      "Work through the ready kt tickets in dependency order."
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "kt Workflow"
+  short_description: "Plan and manage detailed work with kt"
+  default_prompt: "Use $kt-workflow to turn this plan into a detailed epic with small actionable tasks."
