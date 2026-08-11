@@ -23,6 +23,38 @@ The installer prompts for:
 - **Slash commands**: `/kt-create`, `/kt-run`, `/kt-run-all` (global or project scope)
 - **kt permission**: Allows Claude to run kt commands without prompting
 
+## Install the Codex Plugin
+
+The Codex plugin provides the `$kt-workflow` skill. It helps Codex create detailed epics, split work into small tasks, model dependencies, and complete tickets in order.
+
+Install the `kt` CLI first. Then add this repository as a Codex plugin marketplace and install the plugin:
+
+```sh
+codex plugin marketplace add kostyay/kticket
+codex plugin add kticket@kticket
+```
+
+Start a new Codex session after installation. You can then use the skill directly:
+
+```text
+$kt-workflow turn this plan into a detailed epic and bite-sized tasks
+```
+
+You can also open `/plugins` in Codex CLI, select the **kticket** marketplace, and install the plugin there.
+
+For local plugin development, add a checked-out repository instead of the GitHub source:
+
+```sh
+codex plugin marketplace add /absolute/path/to/kticket
+codex plugin add kticket@kticket
+```
+
+To refresh the GitHub marketplace after a new release:
+
+```sh
+codex plugin marketplace upgrade kticket
+```
+
 ## AI Agent Setup
 
 Add to your project's `CLAUDE.md`:

@@ -1,0 +1,20 @@
+{
+  "name": "kticket",
+  "interface": {
+    "displayName": "Kticket"
+  },
+  "plugins": [
+    {
+      "name": "kticket",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kticket"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
